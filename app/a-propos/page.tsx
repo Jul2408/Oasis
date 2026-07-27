@@ -131,7 +131,7 @@ export default function APropos() {
       <section className="relative py-28 md:py-36 bg-ofe-blue-deep overflow-hidden">
         <div className="absolute inset-0 z-0">
           <Image
-            src="/photos/communaute-groupe-01.jpeg"
+            src="/photos/ma sœur.jpeg"
             alt="OFE Communauté"
             fill
             sizes="100vw"
