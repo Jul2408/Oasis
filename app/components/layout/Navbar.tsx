@@ -43,13 +43,13 @@ export default function Navbar() {
 
           {/* Logo — far left with negative margin to hug the edge */}
           <Link href="/" className="flex-shrink-0 flex items-center -ml-6 lg:-ml-8">
-            <div className="relative flex items-center justify-center h-12 py-1.5">
+            <div className="relative flex items-center justify-center h-10 py-1">
               <Image
                 src="/logo.png"
                 alt="Oasis Flamme d'Espérance"
-                height={48}
-                width={120}
-                className="h-10 md:h-11 w-auto object-contain transition-all duration-300"
+                height={40}
+                width={100}
+                className="h-8 md:h-9 w-auto object-contain transition-all duration-300"
                 style={{ width: "auto", height: "auto" }}
                 priority
               />

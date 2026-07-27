@@ -135,7 +135,7 @@ export default function APropos() {
             alt="OFE Communauté"
             fill
             sizes="100vw"
-            className="object-contain opacity-30 object-top"
+            className="object-contain opacity-30 scale-75 md:scale-50 object-center"
           />
           <div className="absolute inset-0 bg-gradient-to-b from-ofe-blue-deep/80 to-ofe-blue-deep/95" />
         </div>

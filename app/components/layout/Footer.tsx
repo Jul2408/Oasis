@@ -62,14 +62,14 @@ export default function Footer() {
           {/* Brand */}
           <div className="lg:col-span-1">
             <Link href="/">
-              <div className="inline-block bg-white rounded-xl px-3 py-2 mb-5">
+              <div className="inline-block bg-white rounded-xl px-3 py-1.5 mb-5">
                 <Image
-                  src="/logo.jpeg"
+                  src="/logo.png"
                   alt="Oasis Flamme d'Espérance"
-                  width={100}
-                  height={40}
+                  width={90}
+                  height={36}
                   style={{ width: "auto", height: "auto" }}
-                  className="h-9 w-auto object-contain"
+                  className="h-7 w-auto object-contain"
                 />
               </div>
             </Link>
@@ -79,15 +79,29 @@ export default function Footer() {
               dignité des familles vulnérables.
             </p>
             <div className="flex gap-3">
-              {[FacebookIcon, InstagramIcon, TwitterIcon].map((Icon, i) => (
-                <a
-                  key={i}
-                  href="#"
-                  className="w-9 h-9 rounded-full bg-white/10 hover:bg-ofe-pink flex items-center justify-center transition-colors"
-                >
-                  <Icon className="w-4 h-4" />
-                </a>
-              ))}
+              <a
+                href="https://www.facebook.com/share/18zRmoVWbP/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="w-9 h-9 rounded-full bg-white/10 hover:bg-ofe-pink flex items-center justify-center transition-colors"
+                aria-label="Facebook"
+              >
+                <FacebookIcon className="w-4 h-4" />
+              </a>
+              <a
+                href="#"
+                className="w-9 h-9 rounded-full bg-white/10 hover:bg-ofe-pink flex items-center justify-center transition-colors"
+                aria-label="Instagram"
+              >
+                <InstagramIcon className="w-4 h-4" />
+              </a>
+              <a
+                href="#"
+                className="w-9 h-9 rounded-full bg-white/10 hover:bg-ofe-pink flex items-center justify-center transition-colors"
+                aria-label="Twitter"
+              >
+                <TwitterIcon className="w-4 h-4" />
+              </a>
             </div>
           </div>
 
@@ -147,8 +161,8 @@ export default function Footer() {
               </li>
               <li className="flex items-center gap-3 text-white/70 text-sm">
                 <Phone className="w-4 h-4 text-ofe-pink flex-shrink-0" />
-                <a href="tel:+237600000000" className="hover:text-white transition-colors">
-                  +237 600 000 000
+                <a href="tel:+237694315034" className="hover:text-white transition-colors">
+                  +237 694 315 034
                 </a>
               </li>
             </ul>
