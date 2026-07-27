@@ -129,13 +129,13 @@ export default function APropos() {
     <>
       {/* Hero */}
       <section className="relative py-28 md:py-36 bg-ofe-blue-deep overflow-hidden">
-        <div className="absolute inset-0 z-0">
+        <div className="absolute inset-0 z-0 flex justify-center items-center">
           <Image
             src="/photos/ma sœur.jpeg"
             alt="OFE Communauté"
             fill
             sizes="100vw"
-            className="object-cover opacity-25"
+            className="object-contain opacity-30 object-top"
           />
           <div className="absolute inset-0 bg-gradient-to-b from-ofe-blue-deep/80 to-ofe-blue-deep/95" />
         </div>
