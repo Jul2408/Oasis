@@ -4,6 +4,7 @@ import "./globals.css";
 import Navbar from "@/app/components/layout/Navbar";
 import Footer from "@/app/components/layout/Footer";
 import CookieBanner from "@/app/components/layout/CookieBanner";
+import BackToTop from "@/app/components/layout/BackToTop";
 
 const plusJakarta = Plus_Jakarta_Sans({
   subsets: ["latin"],
@@ -47,6 +48,7 @@ export default function RootLayout({
         </main>
         <Footer />
         <CookieBanner />
+        <BackToTop />
       </body>
     </html>
   );

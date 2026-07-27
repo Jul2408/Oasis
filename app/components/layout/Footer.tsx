@@ -151,7 +151,7 @@ export default function Footer() {
             <ul className="space-y-4">
               <li className="flex items-start gap-3 text-white/70 text-sm">
                 <MapPin className="w-4 h-4 text-ofe-pink flex-shrink-0 mt-0.5" />
-                <span>Douala, Cameroun<br />Afrique Centrale</span>
+                <span>Jean Paul II, vers Logbaba<br />Douala, Cameroun</span>
               </li>
               <li className="flex items-center gap-3 text-white/70 text-sm">
                 <Mail className="w-4 h-4 text-ofe-pink flex-shrink-0" />
