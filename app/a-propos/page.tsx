@@ -1,29 +1,39 @@
 "use client";
 
-<div className="absolute inset-0 bg-ofe-gradient" />
-</div>
+import Image from "next/image";
+import { motion } from "framer-motion";
+import { Heart } from "lucide-react";
 
-<div className="relative z-10 max-w-container-max mx-auto px-gutter text-center">
-  <motion.div
-    initial={{ opacity: 0, y: 20 }}
-    animate={{ opacity: 1, y: 0 }}
-    transition={{ duration: 0.6 }}
-  >
-    <span className="section-label mb-4 justify-center text-ofe-pink">
-      <span className="w-8 h-0.5 bg-ofe-pink inline-block" />
-      À propos de nous
-      <span className="w-8 h-0.5 bg-ofe-pink inline-block" />
-    </span>
+export default function AboutPage() {
+  return (
+    <>
+      {/* ================= HERO ================= */}
 
-    <h1 className="text-4xl md:text-5xl lg:text-6xl font-extrabold text-white mb-6">
-      Notre Histoire, Notre Vision
-    </h1>
+      <section className="relative overflow-hidden py-24">
+        <div className="absolute inset-0 bg-ofe-gradient" />
 
-    <p className="text-white/80 text-lg max-w-2xl mx-auto leading-relaxed">
-      « Être au service de tout l'Homme et de tout Homme »
-    </p>
-  </motion.div>
-</div>
+        <div className="relative z-10 max-w-container-max mx-auto px-gutter text-center">
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.6 }}
+          >
+            <span className="section-label mb-4 justify-center text-ofe-pink">
+              <span className="w-8 h-0.5 bg-ofe-pink inline-block" />
+              À propos de nous
+              <span className="w-8 h-0.5 bg-ofe-pink inline-block" />
+            </span>
+
+            <h1 className="text-4xl md:text-5xl lg:text-6xl font-extrabold text-white mb-6">
+              Notre Histoire, Notre Vision
+            </h1>
+
+            <p className="text-white/80 text-lg max-w-2xl mx-auto leading-relaxed">
+              « Être au service de tout l'Homme et de tout Homme »
+            </p>
+          </motion.div>
+        </div>
+      </section>
 
 
 {/* Concept de l'orphelinat ambulatoire */}
