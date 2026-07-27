@@ -148,7 +148,7 @@ export default function Footer() {
               <li className="flex items-center gap-3 text-white/70 text-sm">
                 <Phone className="w-4 h-4 text-ofe-pink flex-shrink-0" />
                 <a href="tel:+237600000000" className="hover:text-white transition-colors">
-                  +237 694 315 034
+                  +237 600 000 000
                 </a>
               </li>
             </ul>
