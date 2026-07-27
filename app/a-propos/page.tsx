@@ -65,7 +65,7 @@ export default function APropos() {
         <div className="max-w-container-max mx-auto px-gutter">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center flex-col-reverse lg:flex-row">
             <motion.div initial={{ opacity: 0, scale: 0.95 }} whileInView={{ opacity: 1, scale: 1 }} viewport={{ once: true }} className="relative aspect-square md:aspect-[4/3] rounded-3xl overflow-hidden shadow-xl lg:order-1 order-2">
-              <Image src="/photos/communaute-groupe-04.jpeg" alt="L'équipe OFE" fill sizes="(max-width: 1024px) 100vw, 50vw" className="object-cover" />
+              <Image src="/photos/ma sœur.jpeg" alt="L'équipe OFE" fill sizes="(max-width: 1024px) 100vw, 50vw" className="object-cover" />
             </motion.div>
             <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} className="lg:order-2 order-1">
               <span className="section-label mb-4 block text-ofe-pink">Notre &Eacute;quipe</span>
