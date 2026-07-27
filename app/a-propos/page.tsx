@@ -108,7 +108,7 @@
       >
 
         <Image
-          src="/photos/communaute-groupe-04.jpeg"
+          src="/photos/ma sœur.jpeg"
           alt="L'équipe OFE"
           fill
           sizes="(max-width: 1024px) 100vw, 50vw"
