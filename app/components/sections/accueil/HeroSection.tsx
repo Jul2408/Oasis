@@ -2,9 +2,45 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import { motion, useScroll, useTransform } from "framer-motion";
+import { motion, useReducedMotion, useScroll, useTransform } from "framer-motion";
 import { Heart, ArrowRight, BookOpen, Users, Sparkles } from "lucide-react";
-import { useRef } from "react";
+import { useEffect, useRef, useState } from "react";
+
+const SLIDE_MS = 6500;
+const FADE_S = 1.2;
+
+const heroSlides = [
+  {
+    src: "/photos/communaute-enfants-03.jpeg",
+    alt: "Communauté OFE — Douala, Cameroun",
+    objectClass: "object-[center_28%] md:object-center",
+  },
+  {
+    src: "/photos/mission-kits-remise-fille.jpeg",
+    alt: "Remise de kits scolaires à une élève — OFE",
+    objectClass: "object-[center_18%] md:object-[center_22%]",
+  },
+  {
+    src: "/photos/mission-kits-table-02.jpeg",
+    alt: "Distribution de kits scolaires — Douala",
+    objectClass: "object-[center_30%] md:object-center",
+  },
+  {
+    src: "/photos/communaute-enfants-01.jpeg",
+    alt: "Enfants et familles réunis — OFE",
+    objectClass: "object-[center_22%] md:object-[center_28%]",
+  },
+  {
+    src: "/photos/mission-vivres-table.jpeg",
+    alt: "Distribution de vivres aux familles — OFE",
+    objectClass: "object-[center_35%] md:object-center",
+  },
+  {
+    src: "/photos/communaute-enfants-02.jpeg",
+    alt: "Rassemblement communautaire — Douala",
+    objectClass: "object-[center_25%] md:object-center",
+  },
+];
 
 const containerVariants = {
   hidden: {},
@@ -34,24 +70,69 @@ const statVariants = {
 
 export default function HeroSection() {
   const sectionRef = useRef<HTMLElement>(null);
+  const reduceMotion = useReducedMotion();
+  const [active, setActive] = useState(0);
   const { scrollYProgress } = useScroll({ target: sectionRef, offset: ["start start", "end start"] });
-  const bgY = useTransform(scrollYProgress, [0, 1], ["0%", "25%"]);
+  const bgY = useTransform(scrollYProgress, [0, 1], ["0%", "12%"]);
   const overlayOpacity = useTransform(scrollYProgress, [0, 0.6], [1, 0.4]);
   const textY = useTransform(scrollYProgress, [0, 1], ["0%", "15%"]);
 
+  useEffect(() => {
+    if (reduceMotion) return;
+    const id = window.setInterval(() => {
+      setActive((i) => (i + 1) % heroSlides.length);
+    }, SLIDE_MS);
+    return () => window.clearInterval(id);
+  }, [reduceMotion]);
+
   return (
     <section ref={sectionRef} className="relative min-h-screen flex items-center justify-center overflow-hidden">
-      {/* Parallax background */}
-      <motion.div className="absolute inset-0 z-0" style={{ y: bgY }}>
-        <Image
-          src="/photos/communaute-groupe-01.jpeg"
-          alt="Communauté OFE — Douala, Cameroun"
-          fill
-          sizes="100vw"
-          className="object-cover object-center scale-110"
-          priority
-          quality={90}
-        />
+      {/* Ken Burns slideshow */}
+      <motion.div className="absolute inset-0 z-0 overflow-hidden" style={{ y: bgY }}>
+        {heroSlides.map((slide, i) => {
+          const isActive = reduceMotion ? i === 0 : i === active;
+          const kenBurnsOut = i % 2 === 0;
+
+          return (
+            <motion.div
+              key={slide.src}
+              className="absolute inset-0"
+              initial={false}
+              animate={{ opacity: isActive ? 1 : 0 }}
+              transition={{ duration: reduceMotion ? 0 : FADE_S, ease: [0.4, 0, 0.2, 1] }}
+              aria-hidden={!isActive}
+            >
+              <motion.div
+                className="absolute inset-0"
+                initial={false}
+                animate={
+                  reduceMotion
+                    ? { scale: 1, x: 0, y: 0 }
+                    : isActive
+                      ? kenBurnsOut
+                        ? { scale: [1, 1.08], x: ["0%", "1.5%"], y: ["0%", "-1%"] }
+                        : { scale: [1.08, 1], x: ["1.5%", "0%"], y: ["-1%", "0%"] }
+                      : {}
+                }
+                transition={
+                  isActive && !reduceMotion
+                    ? { duration: SLIDE_MS / 1000, ease: "linear" }
+                    : { duration: 0 }
+                }
+              >
+                <Image
+                  src={slide.src}
+                  alt={slide.alt}
+                  fill
+                  sizes="100vw"
+                  className={`object-cover ${slide.objectClass}`}
+                  priority={i === 0}
+                  quality={88}
+                />
+              </motion.div>
+            </motion.div>
+          );
+        })}
       </motion.div>
 
       {/* Multi-layer overlay */}
@@ -260,6 +341,32 @@ export default function HeroSection() {
           </div>
         </motion.div>
       </motion.div>
+
+      {/* Slideshow dots */}
+      <div
+        className="absolute bottom-24 left-1/2 z-10 flex gap-2 -translate-x-1/2"
+        aria-hidden
+      >
+        {heroSlides.map((slide, i) => (
+          <span
+            key={slide.src}
+            className="relative h-1.5 overflow-hidden rounded-full bg-white/30"
+            style={{ width: i === active ? 28 : 8 }}
+          >
+            {i === active && !reduceMotion && (
+              <motion.span
+                className="absolute inset-y-0 left-0 bg-white/90"
+                initial={{ width: "0%" }}
+                animate={{ width: "100%" }}
+                transition={{ duration: SLIDE_MS / 1000, ease: "linear" }}
+              />
+            )}
+            {i === active && reduceMotion && (
+              <span className="absolute inset-0 bg-white/90" />
+            )}
+          </span>
+        ))}
+      </div>
 
       {/* Scroll indicator */}
       <motion.div

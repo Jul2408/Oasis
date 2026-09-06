@@ -13,7 +13,7 @@ const programs = [
     title: "Éducation pour Tous",
     description:
       "Distribution de kits scolaires complets (cahiers, stylos, calculatrices, sacs à dos) aux élèves des milieux défavorisés avant chaque rentrée scolaire.",
-    photo: "/photos/mission-kits-01.jpeg",
+    photo: "/photos/mission-kits-table-02.jpeg",
     alt: "Distribution de fournitures scolaires",
     stat: "800+ kits",
     statLabel: "distribués",
@@ -27,7 +27,7 @@ const programs = [
     title: "Aide Alimentaire",
     description:
       "Distribution de vivres essentiels (riz, savon, pâtes) aux familles en situation de précarité pour garantir leur sécurité nutritionnelle.",
-    photo: "/photos/mission-vivres-01.jpeg",
+    photo: "/photos/mission-vivres-spaghetti.jpeg",
     alt: "Distribution de vivres — OFE",
     stat: "300+",
     statLabel: "familles nourries",
@@ -41,7 +41,7 @@ const programs = [
     title: "Développement Communautaire",
     description:
       "Renforcement du lien social, soutien aux femmes et aux jeunes, et partenariat avec les congrégations religieuses pour un impact durable.",
-    photo: "/photos/communaute-groupe-02.jpeg",
+    photo: "/photos/communaute-enfants-01.jpeg",
     alt: "Rassemblement communautaire OFE",
     stat: "5+",
     statLabel: "ans de terrain",
@@ -117,7 +117,7 @@ export default function Programs() {
                 style={{ boxShadow: "0 4px 24px rgba(27,42,140,0.08)" }}
               >
                 {/* Photo */}
-                <div className="relative h-52 overflow-hidden">
+                <div className="relative h-64 md:h-56 overflow-hidden">
                   <motion.div
                     className="absolute inset-0"
                     whileHover={{ scale: 1.08 }}
@@ -128,7 +128,7 @@ export default function Programs() {
                       alt={prog.alt}
                       fill
                       sizes="(max-width: 768px) 100vw, 33vw"
-                      className="object-cover"
+                      className="object-cover object-[center_25%]"
                     />
                   </motion.div>
                   {/* Gradient overlay */}

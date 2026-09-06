@@ -9,7 +9,7 @@ export default function DevenirVolontaire() {
     <>
       <section className="relative py-24 bg-ofe-blue-deep overflow-hidden">
         <div className="absolute inset-0 z-0 opacity-20">
-          <Image src="/photos/communaute-groupe-04.jpeg" alt="&Eacute;quipe Volontaires" fill sizes="100vw" className="object-cover" />
+          <Image src="/photos/communaute-enfants-02.jpeg" alt="&Eacute;quipe Volontaires" fill sizes="100vw" className="object-cover" />
           <div className="absolute inset-0 bg-ofe-gradient" />
         </div>
         <div className="relative z-10 max-w-container-max mx-auto px-gutter text-center">

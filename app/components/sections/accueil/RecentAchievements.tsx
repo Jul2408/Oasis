@@ -7,36 +7,36 @@ import { useRef } from "react";
 
 const achievements = [
   {
-    date: "Rentrée 2024",
+    date: "Rentrée 2026",
     location: "Douala, Cameroun",
     title: "Distribution de 800+ kits scolaires",
     description:
       "Cahiers, stylos, calculatrices, équerre, compas… Chaque enfant est reparti équipé pour sa rentrée. Une journée de joie et de solidarité dans les quartiers de Douala.",
-    photo: "/photos/mission-kits-04.jpeg",
+    photo: "/photos/mission-kits-remise-fille.jpeg",
     tag: "Éducation",
     tagColor: "#1B2A8C",
     tagBg: "#E8ECFF",
     accent: "#1B2A8C",
   },
   {
-    date: "Juillet 2024",
+    date: "Septembre 2026",
     location: "Douala, Cameroun",
     title: "Aide alimentaire pour 300 familles",
     description:
       "Distribution de vivres (riz, savon, pâtes alimentaires) aux familles les plus précaires, en partenariat avec les Sœurs Servantes de Marie.",
-    photo: "/photos/mission-vivres-01.jpeg",
+    photo: "/photos/mission-vivres-table.jpeg",
     tag: "Alimentation",
     tagColor: "#E91E8C",
     tagBg: "#FFE4F3",
     accent: "#E91E8C",
   },
   {
-    date: "Juin 2024",
+    date: "Septembre 2026",
     location: "Douala, Cameroun",
     title: "Rassemblement communautaire annuel",
     description:
       "Plus de 100 familles réunies pour célébrer un an d'actions solidaires, partager des témoignages et renforcer les liens entre bénévoles et bénéficiaires.",
-    photo: "/photos/communaute-groupe-04.jpeg",
+    photo: "/photos/communaute-enfants-03.jpeg",
     tag: "Communauté",
     tagColor: "#1B2A8C",
     tagBg: "#E8ECFF",
@@ -128,7 +128,7 @@ export default function RecentAchievements() {
                   style={{ boxShadow: "0 4px 24px rgba(27,42,140,0.08)" }}
                 >
                   {/* Photo */}
-                  <div className="relative h-52 md:h-auto min-h-[200px] overflow-hidden">
+                  <div className="relative h-64 md:h-auto min-h-[220px] overflow-hidden">
                     <motion.div
                       className="absolute inset-0"
                       whileHover={{ scale: 1.06 }}
@@ -139,7 +139,7 @@ export default function RecentAchievements() {
                         alt={item.title}
                         fill
                         sizes="(max-width: 768px) 100vw, 280px"
-                        className="object-cover"
+                        className="object-cover object-[center_22%]"
                       />
                     </motion.div>
                     {/* Color tint on hover */}

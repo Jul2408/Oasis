@@ -26,7 +26,7 @@ const programmesData = [
         </p>
       </>
     ),
-    image: "/photos/mission-enfant-01.jpeg"
+    image: "/photos/mission-kits-remise-fille.jpeg"
   },
   {
     id: "sante",
@@ -48,7 +48,7 @@ const programmesData = [
         </p>
       </>
     ),
-    image: "/photos/mission-soeur-enfant.jpeg"
+    image: "/photos/mission-vivres-table.jpeg"
   },
   {
     id: "autonomisation",
@@ -67,7 +67,7 @@ const programmesData = [
         </p>
       </>
     ),
-    image: "/photos/communaute-groupe-04.jpeg"
+    image: "/photos/communaute-enfants-02.jpeg"
   },
   {
     id: "sensibilisation",
@@ -86,7 +86,7 @@ const programmesData = [
         </p>
       </>
     ),
-    image: "/photos/communaute-groupe-01.jpeg"
+    image: "/photos/communaute-enfants-01.jpeg"
   }
 ];
 
@@ -99,7 +99,7 @@ export default function Programmes() {
       <section className="relative py-24 bg-ofe-blue-deep overflow-hidden">
         <div className="absolute inset-0 z-0 opacity-20">
           <Image 
-            src="/photos/mission-kits-03.jpeg" 
+            src="/photos/mission-kits-table-03.jpeg" 
             alt="Programmes OFE" 
             fill 
             sizes="(max-width: 768px) 100vw, 100vw"
@@ -141,7 +141,7 @@ export default function Programmes() {
           </motion.div>
           <motion.div initial={{ opacity: 0, x: 30 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true }} className="relative aspect-[4/3] rounded-3xl overflow-hidden shadow-2xl">
             <Image 
-              src="/photos/mission-enfant-01.jpeg" 
+              src="/photos/mission-kits-remise-fille.jpeg" 
               alt="Enfant étudiant" 
               fill 
               sizes="(max-width: 768px) 100vw, 50vw"
@@ -156,7 +156,7 @@ export default function Programmes() {
         <div className="max-w-container-max mx-auto px-gutter grid grid-cols-1 lg:grid-cols-2 gap-12 items-center flex-col-reverse lg:flex-row">
           <motion.div initial={{ opacity: 0, x: -30 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true }} className="relative aspect-[4/3] rounded-3xl overflow-hidden shadow-2xl lg:order-1 order-2">
             <Image 
-              src="/photos/mission-soeur-enfant.jpeg" 
+              src="/photos/mission-vivres-table.jpeg" 
               alt="Soin de santé" 
               fill 
               sizes="(max-width: 768px) 100vw, 50vw"

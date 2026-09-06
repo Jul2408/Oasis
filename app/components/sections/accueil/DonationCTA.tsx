@@ -20,13 +20,13 @@ export default function DonationCTA() {
   return (
     <section ref={sectionRef} className="relative py-24 md:py-32 overflow-hidden">
       {/* Parallax background */}
-      <motion.div className="absolute inset-0 z-0" style={{ y: bgY }}>
+      <motion.div className="absolute -inset-10 z-0" style={{ y: bgY }}>
         <Image
-          src="/photos/communaute-groupe-05.jpeg"
+          src="/photos/communaute-enfants-01.jpeg"
           alt="Communauté OFE"
           fill
           sizes="100vw"
-          className="object-cover object-top scale-110"
+          className="object-cover object-[center_20%]"
           quality={80}
         />
       </motion.div>

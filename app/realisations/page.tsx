@@ -6,15 +6,16 @@ import { useState, useRef } from "react";
 import { X, ChevronLeft, ChevronRight, ZoomIn } from "lucide-react";
 
 const images = [
-  { src: "/photos/mission-kits-01.jpeg", alt: "Distribution de kits scolaires", desc: "La joie des enfants lors de la distribution annuelle de kits scolaires." },
-  { src: "/photos/mission-kits-02.jpeg", alt: "Enfants avec leurs kits", desc: "Chaque enfant reçoit un sac complet pour bien démarrer l'année scolaire." },
-  { src: "/photos/mission-kits-03.jpeg", alt: "Bénévoles en action", desc: "L'engagement de nos bénévoles sur le terrain auprès des communautés." },
-  { src: "/photos/mission-vivres-01.jpeg", alt: "Distribution de vivres", desc: "Soutien alimentaire d'urgence aux familles en difficulté." },
-  { src: "/photos/mission-kits-04.jpeg", alt: "Moment de partage", desc: "Partage et solidarité lors de nos visites dans les quartiers défavorisés." },
-  { src: "/photos/mission-kits-05.jpeg", alt: "Enfants studieux", desc: "Le soutien scolaire, une étape clé vers l'autonomisation." },
-  { src: "/photos/communaute-groupe-02.jpeg", alt: "Groupe de bénévoles", desc: "Notre communauté unie pour transformer des vies." },
-  { src: "/photos/communaute-groupe-03.jpeg", alt: "Réunion d'information", desc: "Séances de sensibilisation auprès des jeunes de la communauté." },
-  { src: "/photos/communaute-groupe-04.jpeg", alt: "Sourire de la communauté", desc: "Des résultats concrets et des sourires qui valent toutes les récompenses." },
+  { src: "/photos/mission-kits-remise-fille.jpeg", alt: "Remise de cahiers à une élève", desc: "Chaque enfant repart avec des cahiers, stylos et le matériel pour aborder la rentrée sereinement." },
+  { src: "/photos/mission-kits-remise-jeune.jpeg", alt: "Un jeune chargé de son kit scolaire", desc: "Calculatrices, cahiers et sets de maths : un kit complet, remis en main propre." },
+  { src: "/photos/mission-kits-table-02.jpeg", alt: "Fournitures prêtes pour les élèves", desc: "Tables dressées de cahiers, stylos et calculatrices, devant les enfants réunis pour la distribution." },
+  { src: "/photos/mission-kits-table-01.jpeg", alt: "Kits scolaires assemblés", desc: "Crayons, stylos, sets de maths, ardoises et cahiers : tout le matériel nécessaire, prêt à être remis." },
+  { src: "/photos/mission-kits-table-03.jpeg", alt: "Distribution en salle de classe", desc: "Une salle remplie d'élèves, des tables de fournitures : le moment clé de la rentrée solidaire." },
+  { src: "/photos/mission-vivres-spaghetti.jpeg", alt: "Vivres préparés pour les familles", desc: "Paquets de pâtes alignés pour une distribution alimentaire aux foyers les plus précaires." },
+  { src: "/photos/mission-vivres-table.jpeg", alt: "Aide alimentaire communautaire", desc: "Spaghettis, snacks et sacs de vivres : un soutien concret pour les familles en difficulté." },
+  { src: "/photos/communaute-enfants-03.jpeg", alt: "Les enfants réunis après la mission", desc: "Des dizaines d'enfants et de bénévoles réunis : le visage de notre action à Douala." },
+  { src: "/photos/communaute-enfants-01.jpeg", alt: "Photo de groupe de la communauté", desc: "Bénéficiaires et bénévoles, ensemble devant le lieu de la mission." },
+  { src: "/photos/communaute-enfants-02.jpeg", alt: "Rassemblement des jeunes", desc: "Une communauté unie autour des enfants, au cœur de nos réalisations." },
 ];
 
 const stats = [
@@ -38,7 +39,7 @@ export default function Realisations() {
       {/* Hero */}
       <section ref={heroRef} className="relative bg-ofe-blue-deep py-24 overflow-hidden">
         <motion.div className="absolute inset-0 opacity-15" style={{ y: heroY }}>
-          <Image src="/photos/communaute-groupe-03.jpeg" alt="" fill sizes="100vw" className="object-cover scale-110" />
+          <Image src="/photos/communaute-enfants-03.jpeg" alt="" fill sizes="100vw" className="object-cover scale-110" />
         </motion.div>
         <div className="absolute inset-0 bg-gradient-to-b from-ofe-blue-deep/90 to-ofe-blue/80" />
 

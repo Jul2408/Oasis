@@ -131,7 +131,7 @@ export default function FaireUnDon() {
       <section className="relative bg-ofe-blue-deep py-20 overflow-hidden">
         <div className="absolute inset-0 opacity-10">
           <Image
-            src="/photos/mission-kits-01.jpeg"
+            src="/photos/mission-kits-table-01.jpeg"
             alt="Don OFE"
             fill
             sizes="100vw"

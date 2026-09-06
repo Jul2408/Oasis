@@ -30,7 +30,7 @@ export default function ArticlePage({ params }: { params: Promise<{ slug: string
             alt={article.title}
             fill
             sizes="100vw"
-            className="object-cover scale-105"
+            className="object-cover object-[center_22%]"
             priority
           />
         </motion.div>

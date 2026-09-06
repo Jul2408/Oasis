@@ -36,7 +36,7 @@ export default function QuickIntro() {
             whileInView={{ opacity: 1, x: 0, filter: "blur(0px)" }}
             viewport={{ once: true }}
             transition={{ duration: 0.9, ease: [0.16, 1, 0.3, 1] }}
-            className="relative"
+            className="relative pt-8 pb-12 md:pt-6 md:pb-10"
           >
             <motion.div
               className="relative rounded-3xl overflow-hidden shadow-2xl shadow-ofe-blue/20 aspect-[4/3]"
@@ -45,11 +45,11 @@ export default function QuickIntro() {
               transition={{ duration: 0.4 }}
             >
               <Image
-                src="/photos/mission-distribution-01.jpeg"
+                src="/photos/mission-kits-table-02.jpeg"
                 alt="Distribution de kits scolaires — OFE Douala"
                 fill
                 sizes="(max-width: 1024px) 100vw, 50vw"
-                className="object-cover"
+                className="object-cover object-[center_30%] md:object-center"
                 quality={85}
               />
               {/* Overlay shimmer */}
@@ -69,7 +69,7 @@ export default function QuickIntro() {
             {/* Floating badge */}
             <motion.div
               style={{ y: floatY }}
-              className="absolute -top-5 -right-5 md:-right-8 bg-gradient-to-br from-ofe-pink to-ofe-pink-dark text-white rounded-2xl p-4 shadow-xl shadow-ofe-pink/40 animate-pulse-glow"
+              className="absolute -top-3 right-2 md:-top-5 md:-right-8 bg-gradient-to-br from-ofe-pink to-ofe-pink-dark text-white rounded-2xl p-3 md:p-4 shadow-xl shadow-ofe-pink/40 animate-pulse-glow"
               initial={{ opacity: 0, scale: 0.5, rotate: -15 }}
               whileInView={{ opacity: 1, scale: 1, rotate: 0 }}
               viewport={{ once: true }}
@@ -84,7 +84,7 @@ export default function QuickIntro() {
             {/* Second image floating with parallax */}
             <motion.div
               style={{ y: floatY }}
-              className="absolute -bottom-8 -right-4 md:-right-8 w-36 h-28 md:w-48 md:h-36 rounded-2xl overflow-hidden shadow-xl border-4 border-white"
+              className="absolute -bottom-4 right-2 md:-bottom-8 md:-right-8 w-28 h-24 md:w-48 md:h-36 rounded-2xl overflow-hidden shadow-xl border-4 border-white"
               initial={{ opacity: 0, y: 30, scale: 0.9 }}
               whileInView={{ opacity: 1, y: 0, scale: 1 }}
               viewport={{ once: true }}
@@ -92,11 +92,11 @@ export default function QuickIntro() {
               whileHover={{ scale: 1.06, rotate: -2 }}
             >
               <Image
-                src="/photos/mission-soeur-enfant.jpeg"
+                src="/photos/mission-kits-remise-fille.jpeg"
                 alt="Enfant et sœur de Marie — OFE"
                 fill
                 sizes="(max-width: 768px) 50vw, 25vw"
-                className="object-cover"
+                className="object-cover object-top"
               />
             </motion.div>
 

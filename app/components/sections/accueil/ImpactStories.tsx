@@ -4,12 +4,12 @@ import { motion, useScroll, useTransform } from "framer-motion";
 import { useRef } from "react";
 
 const photos = [
-  { src: "/photos/mission-enfant-03.jpeg", alt: "Enfant heureux avec ses livres", rowSpan: true },
-  { src: "/photos/mission-kits-05.jpeg", alt: "Distribution de fournitures" },
-  { src: "/photos/mission-kits-06.jpeg", alt: "Bénévoles au travail" },
-  { src: "/photos/communaute-groupe-03.jpeg", alt: "La communauté réunie" },
-  { src: "/photos/mission-enfant-04.jpeg", alt: "Jeune fille souriante" },
-  { src: "/photos/mission-kits-07.jpeg", alt: "Kits scolaires prêts" },
+  { src: "/photos/mission-kits-remise-fille.jpeg", alt: "Remise de cahiers à une élève", rowSpan: true },
+  { src: "/photos/mission-kits-table-01.jpeg", alt: "Kits scolaires prêts à distribuer" },
+  { src: "/photos/mission-kits-remise-jeune.jpeg", alt: "Un jeune avec son kit complet" },
+  { src: "/photos/communaute-enfants-02.jpeg", alt: "La communauté réunie" },
+  { src: "/photos/mission-vivres-spaghetti.jpeg", alt: "Vivres prêts pour les familles" },
+  { src: "/photos/mission-kits-table-03.jpeg", alt: "Distribution en classe" },
 ];
 
 export default function ImpactStories() {
@@ -87,7 +87,7 @@ export default function ImpactStories() {
           {/* Photo mosaic with parallax */}
           <motion.div
             style={{ y: gridY }}
-            className="grid grid-cols-3 gap-3 h-[480px]"
+            className="grid grid-cols-2 md:grid-cols-3 gap-3 auto-rows-[160px] sm:auto-rows-[180px] md:h-[480px] md:auto-rows-[minmax(0,1fr)]"
           >
             {photos.map((photo, i) => (
               <motion.div
@@ -113,8 +113,8 @@ export default function ImpactStories() {
                     src={photo.src}
                     alt={photo.alt}
                     fill
-                    className="object-cover"
-                    sizes="(max-width: 768px) 33vw, 200px"
+                    className="object-cover object-top"
+                    sizes="(max-width: 768px) 50vw, 200px"
                   />
                 </motion.div>
 

@@ -21,7 +21,7 @@ export default function Actualites() {
       {/* Hero */}
       <section ref={heroRef} className="relative bg-ofe-blue-deep py-20 overflow-hidden">
         <motion.div className="absolute inset-0 opacity-15" style={{ y: heroY }}>
-          <Image src="/photos/mission-kits-02.jpeg" alt="" fill sizes="100vw" className="object-cover scale-110" />
+          <Image src="/photos/mission-kits-table-02.jpeg" alt="" fill sizes="100vw" className="object-cover object-[center_25%]" />
         </motion.div>
         <div className="absolute inset-0 bg-gradient-to-b from-ofe-blue-deep/95 to-ofe-blue/85" />
         <div className="relative z-10 max-w-container-max mx-auto px-gutter text-center">
@@ -66,7 +66,7 @@ export default function Actualites() {
             >
               <div className="relative h-64 lg:h-auto overflow-hidden">
                 <motion.div className="absolute inset-0" whileHover={{ scale: 1.06 }} transition={{ duration: 0.6, ease: "easeOut" }}>
-                  <Image src={featured.image} alt={featured.title} fill sizes="(max-width:1024px) 100vw, 50vw" className="object-cover" />
+                  <Image src={featured.image} alt={featured.title} fill sizes="(max-width:1024px) 100vw, 50vw" className="object-cover object-[center_22%]" />
                 </motion.div>
                 <div className="absolute inset-0 bg-gradient-to-t from-black/30 to-transparent" />
                 <span className="absolute top-5 left-5 text-white text-xs font-bold px-3 py-1.5 rounded-full" style={{ backgroundColor: featured.categoryColor }}>
@@ -104,7 +104,7 @@ export default function Actualites() {
               >
                 <div className="relative h-48 overflow-hidden flex-shrink-0">
                   <motion.div className="absolute inset-0" whileHover={{ scale: 1.08 }} transition={{ duration: 0.5, ease: "easeOut" }}>
-                    <Image src={article.image} alt={article.title} fill sizes="(max-width:1024px) 100vw, 33vw" className="object-cover" />
+                    <Image src={article.image} alt={article.title} fill sizes="(max-width:1024px) 100vw, 33vw" className="object-cover object-[center_22%]" />
                   </motion.div>
                   <div className="absolute inset-0 bg-gradient-to-t from-black/30 to-transparent" />
                   <span className="absolute top-4 left-4 text-white text-xs font-bold px-3 py-1 rounded-full shadow-sm" style={{ backgroundColor: article.categoryColor }}>
